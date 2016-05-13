@@ -1,0 +1,6 @@
+# # Welcome to the hello-world wiki!
+	«Zlatan Ibrahimovic va donc jouer samedi son dernier match au Parc des Princes…
+Ecoutez, ce n’est pas un jour joyeux mais ce jour-là devait arriver. Quelque chose me dit que ce sera un match très intéressant à suivre. Tout le monde aura à cœur, les joueurs, lui, le public, de faire quelque chose.
+Que retiendrez-vous de son passage au PSG ?
+Beaucoup de choses. Il faudrait plus qu’un quart d’heure pour évoquer sa carrière au PSG. Ça a été avant tout un fantastique joueur. Je connaissais le joueur, l’homme un peu moins et j’ai une grande admiration pour l’homme. Il a été un élément déterminant dans le projet du PSG, sur le terrain et en termes d’image. Avec son charisme, il ne laisse pas indifférent. Il a plus que contribuer à ce que le nouveau projet du PSG devienne réalité et dépasse peut-être les espérances du propriétaire. En très peu de temps, lui et les autres joueurs ont fait que le projet du PSG soit mondialement connu. Donc : merci à lui ! Ce que je retiens aussi, c’est le compétiteur. J’ai rarement vu un compétiteur comme lui. Il veut tout gagner, jouer tous les matches. C’est un très grand personnage.
+Vous aviez acté depuis longtemps cette fin de collaboration ?
